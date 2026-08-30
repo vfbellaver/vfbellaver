@@ -8,7 +8,7 @@ Meu foco atual, é buscar implementar processos de desenvolvimento de funcionali
 
 ## 🏆 Certificações
 
-<div align="left" style="display: flex; gap: 12px; align-items: center;">
+<div align="left" style="display: flex; gap: 25px; align-items: center;">
   <img src="img/admin-cert.png" alt="Salesforce Administrator" width="112" height="112" />
   <img src="img/app-builder-cert.png" alt="Salesforce Platform App Builder" width="112" height="112" />
   <img src="img/dev-cert.png" alt="Salesforce Platform Developer I" width="112" height="112" />
