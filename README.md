@@ -17,5 +17,5 @@ Meu foco atual, é buscar implementar processos de desenvolvimento de funcionali
 
 ## 📌 Informações Profissionais
 
-- 🔗 **Trailblazer Profile:** [link do seu perfil aqui]
+- 🔗 **Trailblazer Profile:** [Vagner Bellaver](https://www.salesforce.com/trailblazer/vbellaver)
 - 💼 **LinkedIn:** [Vagner Bellaver](https://www.linkedin.com/in/vagner-bellaver/)
