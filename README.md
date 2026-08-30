@@ -1,16 +1,21 @@
-## Hi there 👋
+👨‍💻 Vagner Bellaver
 
-<!--
-**vfbellaver/vfbellaver** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fala ai 👋 — Sou Desenvolvedor Salesforce com algum tempo na área. me formei em Tecnologia em Sistemas para Internet pelo IFMS em 2017. 
 
-Here are some ideas to get you started:
+Comecei a atuar com Salesforce desde Março/2018 como trainee e dai pra frente foi só alegrias.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Meu foco atual, é buscar implementar processos de desenvolvimento de funcionalidades do Salesforce criando workflows de IA, agentes customizados, e skills voltadas para Salesforce.
+
+## 🏆 Certificações
+
+<div align="left" style="display: flex; gap: 12px; align-items: center;">
+  <img src="img/admin-cert.png" alt="Salesforce Administrator" width="112" height="112" />
+  <img src="img/app-builder-cert.png" alt="Salesforce Platform App Builder" width="112" height="112" />
+  <img src="img/dev-cert.png" alt="Salesforce Platform Developer I" width="112" height="112" />
+  <img src="img/sharing-visibility-cert.png" alt="Salesforce Sharing and Visibility Designer" width="112" height="112" />
+</div>
+
+## 📌 Informações Profissionais
+
+- 🔗 **Trailblazer Profile:** [link do seu perfil aqui]
+- 💼 **LinkedIn:** [Vagner Bellaver](https://www.linkedin.com/in/vagner-bellaver/)
